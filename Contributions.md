@@ -10,6 +10,7 @@
 - fix: バグの修正
 - chore: cp, mv, rmなどあまり本質じゃないところ
 - mod: module, package周り
+- refactor: refactoringに関するcommit
 ## Branch
 ##### 機能追加
 - `feature/機能名`でdevelopからブランチを切って作業してください.
